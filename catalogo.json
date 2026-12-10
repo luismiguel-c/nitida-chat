@@ -1,0 +1,265 @@
+{
+  "marca": "Nítida Embalagens",
+  "moeda": "BRL",
+  "ficticio": true,
+  "condicoes": [
+    "Venda em pacotes fechados por modelo. Frete calculado à parte.",
+    "Impressão de marca ou medidas especiais sob orçamento.",
+    "Preços fictícios para simulação de atendimento."
+  ],
+  "orcamento_personalizado": [
+    "uso",
+    "medidas desejadas",
+    "quantidade",
+    "arte ou número de cores",
+    "prazo desejado"
+  ],
+  "produtos": [
+    {
+      "sku": "estojo-encaixe-pequeno",
+      "nome": "Estojo de encaixe pequeno",
+      "linha": "Estojos rígidos",
+      "rigidez": "rígida",
+      "material": "Polipropileno (PP) translúcido com tampa articulada e fecho frontal.",
+      "medidas_internas_cm": {
+        "comprimento": 9,
+        "largura": 6,
+        "altura": 2
+      },
+      "uso": "Para cartelas de brincos, broches e pequenas peças.",
+      "orientacao": "Meça a peça na posição em que ela será guardada, incluindo saliências.",
+      "unidades_por_pacote": 50,
+      "preco_unitario_centavos": 210,
+      "preco_pacote_centavos": 10500
+    },
+    {
+      "sku": "estojo-encaixe-medio",
+      "nome": "Estojo de encaixe médio",
+      "linha": "Estojos rígidos",
+      "rigidez": "rígida",
+      "material": "Polipropileno (PP) translúcido com tampa articulada e fecho frontal.",
+      "medidas_internas_cm": {
+        "comprimento": 16,
+        "largura": 10,
+        "altura": 4
+      },
+      "uso": "Para cabos curtos, adaptadores e kits de montagem.",
+      "orientacao": "Meça a peça na posição em que ela será guardada, incluindo saliências.",
+      "unidades_por_pacote": 25,
+      "preco_unitario_centavos": 440,
+      "preco_pacote_centavos": 11000
+    },
+    {
+      "sku": "estojo-encaixe-grande",
+      "nome": "Estojo de encaixe grande",
+      "linha": "Estojos rígidos",
+      "rigidez": "rígida",
+      "material": "Polipropileno (PP) translúcido com tampa articulada e fecho frontal.",
+      "medidas_internas_cm": {
+        "comprimento": 23,
+        "largura": 15,
+        "altura": 6
+      },
+      "uso": "Para reunir ferramentas pequenas em um só estojo.",
+      "orientacao": "Meça a peça na posição em que ela será guardada, incluindo saliências.",
+      "unidades_por_pacote": 20,
+      "preco_unitario_centavos": 730,
+      "preco_pacote_centavos": 14600
+    },
+    {
+      "sku": "pote-rosca-pequeno",
+      "nome": "Pote de rosca pequeno",
+      "linha": "Potes rígidos",
+      "rigidez": "rígida",
+      "material": "Corpo cilíndrico em PET transparente e tampa de rosca em PP.",
+      "medidas_internas_cm": {
+        "diâmetro da boca": 4,
+        "altura útil": 5
+      },
+      "uso": "Para separar miçangas e lantejoulas por cor.",
+      "orientacao": "Confira se a peça passa pela boca do pote antes de escolher o modelo.",
+      "unidades_por_pacote": 50,
+      "preco_unitario_centavos": 160,
+      "preco_pacote_centavos": 8000
+    },
+    {
+      "sku": "pote-rosca-medio",
+      "nome": "Pote de rosca médio",
+      "linha": "Potes rígidos",
+      "rigidez": "rígida",
+      "material": "Corpo cilíndrico em PET transparente e tampa de rosca em PP.",
+      "medidas_internas_cm": {
+        "diâmetro da boca": 6,
+        "altura útil": 8
+      },
+      "uso": "Para botões, ilhoses e ferragens de costura.",
+      "orientacao": "Confira se a peça passa pela boca do pote antes de escolher o modelo.",
+      "unidades_por_pacote": 30,
+      "preco_unitario_centavos": 285,
+      "preco_pacote_centavos": 8550
+    },
+    {
+      "sku": "pote-rosca-grande",
+      "nome": "Pote de rosca grande",
+      "linha": "Potes rígidos",
+      "rigidez": "rígida",
+      "material": "Corpo cilíndrico em PET transparente e tampa de rosca em PP.",
+      "medidas_internas_cm": {
+        "diâmetro da boca": 8,
+        "altura útil": 10
+      },
+      "uso": "Para rolhas, carretéis e peças de artesanato.",
+      "orientacao": "Confira se a peça passa pela boca do pote antes de escolher o modelo.",
+      "unidades_por_pacote": 20,
+      "preco_unitario_centavos": 420,
+      "preco_pacote_centavos": 8400
+    },
+    {
+      "sku": "envelope-fecho-pequeno",
+      "nome": "Envelope com fecho pequeno",
+      "linha": "Envelopes flexíveis",
+      "rigidez": "flexível",
+      "material": "Filme transparente de polietileno (PE) com fecho de pressão.",
+      "medidas_internas_cm": {
+        "largura útil": 8,
+        "altura útil abaixo do fecho": 10
+      },
+      "uso": "Para etiquetas, apliques e pequenos aviamentos.",
+      "orientacao": "Considere a espessura do conteúdo ao escolher a largura do envelope.",
+      "unidades_por_pacote": 100,
+      "preco_unitario_centavos": 22,
+      "preco_pacote_centavos": 2200
+    },
+    {
+      "sku": "envelope-fecho-medio",
+      "nome": "Envelope com fecho médio",
+      "linha": "Envelopes flexíveis",
+      "rigidez": "flexível",
+      "material": "Filme transparente de polietileno (PE) com fecho de pressão.",
+      "medidas_internas_cm": {
+        "largura útil": 15,
+        "altura útil abaixo do fecho": 20
+      },
+      "uso": "Para cartelas de adesivos e acessórios de tecido.",
+      "orientacao": "Considere a espessura do conteúdo ao escolher a largura do envelope.",
+      "unidades_por_pacote": 100,
+      "preco_unitario_centavos": 45,
+      "preco_pacote_centavos": 4500
+    },
+    {
+      "sku": "envelope-fecho-grande",
+      "nome": "Envelope com fecho grande",
+      "linha": "Envelopes flexíveis",
+      "rigidez": "flexível",
+      "material": "Filme transparente de polietileno (PE) com fecho de pressão.",
+      "medidas_internas_cm": {
+        "largura útil": 25,
+        "altura útil abaixo do fecho": 35
+      },
+      "uso": "Para lenços, moldes e peças de tecido dobradas.",
+      "orientacao": "Considere a espessura do conteúdo ao escolher a largura do envelope.",
+      "unidades_por_pacote": 50,
+      "preco_unitario_centavos": 85,
+      "preco_pacote_centavos": 4250
+    },
+    {
+      "sku": "bandeja-expositora-pequeno",
+      "nome": "Bandeja expositora pequena",
+      "linha": "Bandejas rígidas",
+      "rigidez": "rígida",
+      "material": "PET transparente com borda e topo aberto.",
+      "medidas_internas_cm": {
+        "comprimento": 12,
+        "largura": 8,
+        "altura": 2
+      },
+      "uso": "Para organizar brincos e peças de mostruário.",
+      "orientacao": "Meça a base da peça e confira a altura da borda.",
+      "unidades_por_pacote": 50,
+      "preco_unitario_centavos": 95,
+      "preco_pacote_centavos": 4750
+    },
+    {
+      "sku": "bandeja-expositora-medio",
+      "nome": "Bandeja expositora média",
+      "linha": "Bandejas rígidas",
+      "rigidez": "rígida",
+      "material": "PET transparente com borda e topo aberto.",
+      "medidas_internas_cm": {
+        "comprimento": 18,
+        "largura": 12,
+        "altura": 3
+      },
+      "uso": "Para apresentar acessórios e conjuntos de papelaria.",
+      "orientacao": "Meça a base da peça e confira a altura da borda.",
+      "unidades_por_pacote": 25,
+      "preco_unitario_centavos": 170,
+      "preco_pacote_centavos": 4250
+    },
+    {
+      "sku": "bandeja-expositora-grande",
+      "nome": "Bandeja expositora grande",
+      "linha": "Bandejas rígidas",
+      "rigidez": "rígida",
+      "material": "PET transparente com borda e topo aberto.",
+      "medidas_internas_cm": {
+        "comprimento": 26,
+        "largura": 18,
+        "altura": 4
+      },
+      "uso": "Para expor kits e peças de artesanato.",
+      "orientacao": "Meça a base da peça e confira a altura da borda.",
+      "unidades_por_pacote": 20,
+      "preco_unitario_centavos": 295,
+      "preco_pacote_centavos": 5900
+    },
+    {
+      "sku": "saco-transparente-pequeno",
+      "nome": "Saco transparente pequeno",
+      "linha": "Sacos flexíveis",
+      "rigidez": "flexível",
+      "material": "Filme de polipropileno (PP) com boca aberta.",
+      "medidas_internas_cm": {
+        "largura útil": 10,
+        "altura útil": 15
+      },
+      "uso": "Para acondicionar cartões e pequenos apliques.",
+      "orientacao": "Considere a espessura do conteúdo e a folga para fechar a boca.",
+      "unidades_por_pacote": 100,
+      "preco_unitario_centavos": 14,
+      "preco_pacote_centavos": 1400
+    },
+    {
+      "sku": "saco-transparente-medio",
+      "nome": "Saco transparente médio",
+      "linha": "Sacos flexíveis",
+      "rigidez": "flexível",
+      "material": "Filme de polipropileno (PP) com boca aberta.",
+      "medidas_internas_cm": {
+        "largura útil": 18,
+        "altura útil": 25
+      },
+      "uso": "Para embalar cadernetas e kits de papelaria.",
+      "orientacao": "Considere a espessura do conteúdo e a folga para fechar a boca.",
+      "unidades_por_pacote": 100,
+      "preco_unitario_centavos": 29,
+      "preco_pacote_centavos": 2900
+    },
+    {
+      "sku": "saco-transparente-grande",
+      "nome": "Saco transparente grande",
+      "linha": "Sacos flexíveis",
+      "rigidez": "flexível",
+      "material": "Filme de polipropileno (PP) com boca aberta.",
+      "medidas_internas_cm": {
+        "largura útil": 30,
+        "altura útil": 40
+      },
+      "uso": "Para agrupar peças leves de tecido.",
+      "orientacao": "Considere a espessura do conteúdo e a folga para fechar a boca.",
+      "unidades_por_pacote": 50,
+      "preco_unitario_centavos": 56,
+      "preco_pacote_centavos": 2800
+    }
+  ]
+}

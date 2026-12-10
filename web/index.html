@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nítida · Consultor de embalagens</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><div class="brand">nítida<span>.</span></div><span class="division">embalagens</span><a href="/catalogo.pdf" target="_blank" rel="noopener">Catálogo em PDF ↗</a></header>
+<main><aside><div class="eyebrow">COLEÇÃO DE EMBALAGENS</div><h1>Catálogo</h1>
+<div id="families" aria-label="Famílias de embalagens"></div>
+<figure><img id="photo" src="/estojo.jpg" alt="Estojos translúcidos com tampa articulada"><figcaption>Imagem ilustrativa</figcaption></figure>
+<h2 id="line">Estojos rígidos</h2><p class="hint">Selecione um modelo para consultar no chat.</p>
+<div id="products"></div><button type="button" id="compare-family">Comparar tamanhos no chat</button><p class="foot">Preços simulados por pacote fechado.</p>
+</aside>
+<section class="panel" aria-label="Atendimento"><div class="panelhead"><div><div class="eyebrow">ATENDIMENTO</div><h2>Consultor de embalagens</h2></div><span id="mode">Conectando…</span></div>
+<div class="messages" role="log" aria-live="polite" id="messages"></div>
+<div class="compose"><button type="button" class="chat-example" id="fit-example">Testar com as medidas de uma peça ↗</button>
+<button type="button" class="chat-example" id="example">Cotar 30 potes médios ↗</button>
+<form><label class="sr" for="message">Sua mensagem</label><input id="message" maxlength="1600" placeholder="Escreva sua mensagem…" autocomplete="off" required><button id="send">Enviar ↑</button></form><p role="status" id="status"></p></div></section>
+<section class="quote" aria-labelledby="quote-heading">
+  <div class="quote-top">
+    <span class="eyebrow">ORÇAMENTO SIMULADO</span>
+    <h2 id="quote-heading">Ficha de orçamento</h2>
+    <p id="quote-meta">Informe um modelo e a quantidade no chat para gerar a ficha.</p>
+  </div>
+  <div id="quote-items"></div>
+  <div id="quote-summary" hidden>
+    <div class="quote-total"><span>Total</span><strong id="quote-total"></strong></div>
+    <p class="hint">Frete à parte.</p>
+  </div>
+  <div class="quote-history">
+    <label for="saved-quotes">Abrir orçamento salvo</label>
+    <select id="saved-quotes" disabled><option value="">Selecione uma ficha</option></select>
+    <button type="button" id="new-quote" disabled>Novo orçamento</button>
+  </div>
+</section>
+<section class="bot-flow" aria-labelledby="fluxo-titulo">
+  <div class="workflow-heading">
+    <div><h2 id="fluxo-titulo">Como funciona o chatbot</h2>
+      <p class="hint">Selecione um bloco para explorar o caminho de um orçamento.</p></div>
+    <a class="flow-pdf" href="/nitida-fluxo-de-atendimento.pdf" target="_blank" rel="noopener">Ver diagrama em PDF ↗</a>
+  </div>
+  <div class="workflow-board">
+    <div class="workflow-key"><span>Fluxo do pedido</span><span>Recurso utilizado</span></div>
+    <div id="workflow-graph" role="group" aria-label="Etapas do orçamento e recursos conectados"></div>
+  </div>
+  <dialog id="flow-detail" aria-labelledby="flow-detail-title">
+    <div class="flow-dialog-head"><span id="flow-file"></span><button type="button" id="flow-close" aria-label="Fechar explicação">×</button></div>
+    <h3 id="flow-detail-title"></h3>
+    <p id="flow-description"></p>
+    <dl><dt>Entrada</dt><dd id="flow-in"></dd><dt>Saída</dt><dd id="flow-out"></dd></dl>
+    <div id="flow-demo" hidden>
+      <label for="flow-quantity">Simular quantidade de potes médios</label>
+      <input type="number" id="flow-quantity" min="1" max="999999" step="1" value="31">
+      <output id="flow-result" for="flow-quantity" aria-live="polite"></output>
+    </div>
+  </dialog>
+</section>
+</main>
+<footer class="credit">
+  Desenvolvido por <strong>Luis Miguel</strong> · <a href="https://github.com/luismiguel-c">GitHub de Luis Miguel</a>
+</footer>
+</body></html>

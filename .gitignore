@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Bancos de conversas e arquivos auxiliares do SQLite
+*.sqlite3*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.log
+
+# Configuração e credenciais locais
+.env
+.env.*
+*.env
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+.secrets/
+secrets/
